@@ -1,10 +1,38 @@
-<!DOCTYPE html>
-<html>
+<title>Welcome to Ikram's Page</title>
+  <style>
+    body {
+      background-color: #f0f8ff; /* light blue background */
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: #333;
+    }
+  </style>
+</head>
 <body>
-
+  <h1>Hello, I'm Ikram!</h1>
+  <p>This page was customized as part of Lab 4. It uses HTML and JavaScript to create interactive content and practice working with local files.</p>
+  <button onclick="toggleLight()">Click me!</button>
+  <img id="lightbulb" src="pic_bulboff.gif" alt="Lightbulb" />
+  <script>
+    function toggleLight() {
+      var bulb = document.getElementById('lightbulb');
+      if (bulb.src.includes('bulboff')) {
+        bulb.src = 'pic_bulbon.gif';
+      } else {
+        bulb.src = 'pic_bulboff.gif';
+      }
+    }
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html>
+<body style="background-color: #f0f8ff;"></body>>
+<h1>Welcome, Samantha!</h1>
 <h2>Simple Web Page with HTML and JavaScript</h2>
 
 <p>JavaScript can change HTML attribute values.</p>
+<p>This is my custom version of the Lab 4 web page for INET4031. I updated the background, added my name, and changed the text to make it unique.</p>
 
 <p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
 
@@ -16,3 +44,4 @@
 
 </body>
 </html>
+
